@@ -1,9 +1,11 @@
 # Scoop monitor digest
-Generated 2026-11-30 02:59Z. Covers 2026-11-29 02:59Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-11-30 14:37Z. Covers 2026-11-29 14:37Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- dlr-permit-watch / anaheim-accela ran PARTIAL: 10 searches across Building/Fire/Planning x 7 streets; PARTIAL, skipped 4: Building/HARBOR 2026-09-30, Building/HARBOR 2026-10-30, Building/MAGIC 2026-06-02, Building/MAGIC 2026-07-02; stopped early a
-- disney-menu-watch is STALE: last run 24.2h ago (limit 8h)
+- closure-watch is STALE: last run 11.5h ago (limit 8h)
+- dlr-permit-watch / anaheim-accela ran PARTIAL: 10 searches across Building/Fire/Planning x 7 streets; PARTIAL, skipped 4: Building/HARBOR 2026-10-01, Building/HARBOR 2026-10-31, Building/MAGIC 2026-06-03, Building/MAGIC 2026-07-03; stopped early a
+- disney-menu-watch is STALE: last run 11.5h ago (limit 8h)
+- paris-menu-watch: 1 failure(s) in last run (2026-11-30 13:02Z): P2DR02_la-terrasse-panoramique.pdf: HTTP Error 502: Bad Gateway
 
 ## Closures (0)
 - none
@@ -14,14 +16,14 @@ Generated 2026-11-30 02:59Z. Covers 2026-11-29 02:59Z to now (24h). Every line s
 ## Menu prices by venue (0)
 - none
 
-## Menu daily reports (new/gone items, venue changes) (0)
-- none
+## Menu daily reports (new/gone items, venue changes) (1)
+- [2026-11-30 11:13Z] WDW: D-Luxe Burger: -1 gone, items 30 → 29
 
 ## Monitor health
-- closure-watch: last run 5.8h ago OK
-- dlr-permit-watch: last run 4.2h ago RAN; anaheim-accela PARTIAL
-- wdw-permit-watch: last run 4.3h ago OK
-- disney-menu-watch: last run 24.2h ago STALE (limit 8h)
-- wdw-menu-watch: last run 1.1h ago OK
-- paris-menu-watch: last run 0.5h ago OK
-- shanghai-menu-watch: last run 1.7h ago OK
+- closure-watch: last run 11.5h ago STALE (limit 8h)
+- dlr-permit-watch: last run 4.7h ago RAN; anaheim-accela PARTIAL
+- wdw-permit-watch: last run 4.7h ago OK
+- disney-menu-watch: last run 11.5h ago STALE (limit 8h)
+- wdw-menu-watch: last run 3.4h ago OK
+- paris-menu-watch: last run 1.6h ago OK
+- shanghai-menu-watch: last run 13.3h ago OK
