@@ -1,15 +1,17 @@
 # Scoop monitor digest
-Generated 2026-12-04 19:55Z. Covers 2026-12-03 19:55Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-05 02:41Z. Covers 2026-12-04 02:41Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- disney-menu-watch is STALE: last run 15.0h ago (limit 8h)
-- wdw-menu-watch is STALE: last run 17.0h ago (limit 8h)
+- dlr-permit-watch / anaheim-accela ran PARTIAL: 15 searches across Building/Fire/Planning x 7 streets; PARTIAL, skipped 4: Building/MAGIC 2026-09-06, Building/MAGIC 2026-10-06, Building/MAGIC 2026-11-05, Building/KATELLA 2026-06-08; stopped early a
+- disney-menu-watch is STALE: last run 21.7h ago (limit 8h)
 - paris-menu-watch: 1 failure(s) in last run (2026-12-04 03:58Z): https://www.disneylandparis.com/en-gb/dining/disneyland-park/silver-spur-steakhouse: HTTP Error 404: Not Found
 
 ## Closures (0)
 - none
 
-## Permits (15)
+## Permits (17)
+- [2026-12-05 01:49Z] DLR STATUS BLD2026-05634 [Ready to Issue -> Issued]: DLR - Small World Mall - New Years Eve '26 - Miscellaneous: Install platform with stairs and (2) light towers. REF:BLD2026-05631 (12-26-26 thru 1-01-27)
+- [2026-12-05 01:49Z] DLR STATUS BLD2026-05631 [Ready to Issue -> Issued]: DLR - Main Street - New Years Eve '26 - Miscellaneous: Install platform with stairs and (2) light towers. REF:BLD2026-05634 (12-26-26 thru 1-01-27)
 - [2026-12-04 19:05Z] DLR STATUS BLD2026-05634 [Plan Review -> Ready to Issue]: DLR - Small World Mall - New Years Eve '26 - Miscellaneous: Install platform with stairs and (2) light towers. REF:BLD2026-05631 (12-26-26 thru 1-01-27)
 - [2026-12-04 19:05Z] DLR STATUS BLD2026-05631 [Plan Review -> Ready to Issue]: DLR - Main Street - New Years Eve '26 - Miscellaneous: Install platform with stairs and (2) light towers. REF:BLD2026-05634 (12-26-26 thru 1-01-27)
 - [2026-12-04 19:05Z] DLR STATUS BLD2026-05357 [Issued -> Finaled]: Electrical to support DCA - Avenger's Campus - Tenant Improvement. REF BLD2026-04450
@@ -31,14 +33,15 @@ Generated 2026-12-04 19:55Z. Covers 2026-12-03 19:55Z to now (24h). Every line s
 - [2026-12-04 04:56Z] DLR Paradise Garden Grill (Disney California Adventure): 1 changes (1 up, 0 down), 4% to 4%
 - [2026-12-04 04:56Z] DLR Boardwalk Pizza & Pasta (Disney California Adventure): 1 changes (1 up, 0 down), 4% to 4%
 
-## Menu daily reports (new/gone items, venue changes) (1)
+## Menu daily reports (new/gone items, venue changes) (2)
+- [2026-12-04 22:00Z] WDW: Sanaa: +1 new, items 97 → 98
 - [2026-12-04 02:58Z] WDW: Flying Fish: +6 new, -6 gone LIKELY NEW MENU; Everything POP Shopping & Dining: -1 gone, items 223 → 222
 
 ## Monitor health
-- closure-watch: last run 4.3h ago OK
-- dlr-permit-watch: last run 0.7h ago OK
+- closure-watch: last run 3.7h ago OK
+- dlr-permit-watch: last run 0.8h ago RAN; anaheim-accela PARTIAL
 - wdw-permit-watch: last run 0.8h ago OK
-- disney-menu-watch: last run 15.0h ago STALE (limit 8h)
-- wdw-menu-watch: last run 17.0h ago STALE (limit 8h)
-- paris-menu-watch: last run 5.5h ago OK
-- shanghai-menu-watch: last run 12.8h ago OK
+- disney-menu-watch: last run 21.7h ago STALE (limit 8h)
+- wdw-menu-watch: last run 4.7h ago OK
+- paris-menu-watch: last run 4.3h ago OK
+- shanghai-menu-watch: last run 1.0h ago OK
