@@ -1,35 +1,41 @@
 # Scoop monitor digest
-Generated 2026-12-07 23:23Z. Covers 2026-12-06 23:23Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-08 08:41Z. Covers 2026-12-07 08:41Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- closure-watch is STALE: last run 14.0h ago (limit 8h)
-- dlr-permit-watch / anaheim-accela ran PARTIAL: 17 searches across Building/Fire/Planning x 7 streets; PARTIAL, skipped 4: Building/MAGIC 2026-11-07, Building/KATELLA 2026-06-10, Building/KATELLA 2026-07-10, Building/KATELLA 2026-08-09; stopped ear
-- dlr-permit-watch is STALE: last run 13.4h ago (limit 8h)
-- wdw-permit-watch is STALE: last run 13.5h ago (limit 8h)
-- disney-menu-watch is STALE: last run 14.0h ago (limit 8h)
-- wdw-menu-watch is STALE: last run 12.3h ago (limit 8h)
-- shanghai-menu-watch: last run ABORTED (2026-12-07 14:53Z): 
+- closure-watch is STALE: last run 9.1h ago (limit 8h)
+- dlr-permit-watch is STALE: last run 8.8h ago (limit 8h)
+- disney-menu-watch is STALE: last run 9.1h ago (limit 8h)
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-08 03:25Z): scat-cats-club-cafe: HTTP 404
 
-## Closures (4)
-- [2026-12-06] DLR ENTERED THE WINDOW: Pinocchio's Daring Journey (Disneyland Park) Refurbishment 2027-01-04..2027-01-04
-- [2026-12-06] DLR ENTERED THE WINDOW: Snow White's Enchanted Wish (Disneyland Park) Refurbishment 2027-01-04..2027-01-04
+## Closures (2)
 - [2026-12-07] WDW ENTERED THE WINDOW: Astro Orbiter (Magic Kingdom Park) Refurbishment 2027-01-05..2027-01-05
 - [2026-12-07] WDW ENTERED THE WINDOW: Jingle Cruise (Magic Kingdom Park) Closed 2027-01-05..2027-01-05
 
-## Permits (0)
-- none
+## Permits (10)
+- [2026-12-07 23:50Z] DLR STATUS BLD2026-06033 [Plan Review -> Ready to Issue]: DCA - SF Workplace/Embarcadero Gifts - Electrical: Modify electrical and disconnect to parade lift.
+- [2026-12-07 23:50Z] DLR STATUS BLD2026-05975 [Ready to Issue -> Issued]: Electrical to support GCH - Landscape Rehab - Area Development. REF BLD2026-03865
+- [2026-12-07 23:50Z] DLR STATUS BLD2026-05909 [Ready to Issue -> Issued]: Electrical to support DLR - North Service Area - Team Disney - Tenant Improvement. REF BLD2026-05708
+- [2026-12-07 23:50Z] DLR STATUS BLD2026-05367 [Plan Review -> Issued]: DLR - Adventure Land/Holiday Overlay - Miscellaneous: Install (1) roof top themed element
+- [2026-12-07 23:50Z] DLR STATUS BLD2026-05364 [Plan Review -> Issued]: DCA - Cars Land/Holiday Overlay - Miscellaneous: Install (9) garlands and (2) roof top themed elements. (11/01/26 thru 01/07/27)
+- [2026-12-07 23:50Z] DLR STATUS BLD2026-04707 [Plan Review -> Issued]: DLR - North Service Area - Tenant Improvement: Install (6) prefabricated pods at first and second floor. Pods connected to existing electrical.
+- [2026-12-07 23:50Z] DLR STATUS BLD2026-04487 [Plan Review -> Issued]: DLR - North Service Area - Tenant Improvement: Remove and replace (3) existing compressors within existing plant. Replace roof mounted equipment and facade mounted piping. Restripe stalls. 3000 amp switchgear. With mechanical, electrical and plumbing. (BLD2026-04486)
+- [2026-12-07 23:50Z] DLR STATUS (revision) BLD2026-03191-REV01 [Plan Review -> Closed]: DCA - Grizzly Peak - Rushin' River Outfitters - Tenant Improvement: Replace boiler, expansion tank and pumps. Install ceiling mounted pump. Relocate eyewash station. With electrical, mechanical and plumbing.
+- [2026-12-07 23:50Z] DLR STATUS (revision) BLD2025-06431-REV02 [Plan Review -> Closed]: DLR - East Parking Structure - New Commercial Construction: 3,115,680 sq ft 7-level open parking structure core and shell. 13,945 sq ft for (18) canopies. (129) light poles at roof level. Install 316 EV chargers. With limited mechanical, electrical and plumbing.
+- [2026-12-07 23:50Z] DLR STATUS (revision) BLD2025-04989-REV02 [Plan Review -> Closed]: DTD - Building D - Trade Only: Electrical, mechanical and plumbing for installation of gas and water piping for additional flow sensors.
 
-## Menu prices by venue (0)
-- none
+## Menu prices by venue (1)
+- [2026-12-08 03:21Z] WDW Yak & Yeti™ Restaurant (Disney's Animal Kingdom): 24 changes (24 up, 0 down), 0.6% to 6.3%
 
-## Menu daily reports (new/gone items, venue changes) (1)
+## Menu daily reports (new/gone items, venue changes) (3)
+- [2026-12-08 03:25Z] WDW: The Mara: +15 new, -1 gone, items 155 → 169; Grand Floridian Cafe: +2 new, items 142 → 144; Narcoossee's: +2 new, -2 gone; Private Dining at Disney's Grand Floridian Resort & Spa: +5 new, -1 gone, items 100 → 105; Woody's Lunch Box: -1 gone, items 39 → 38; Tiffins Restaurant: -4 gone, items 99 → 95; 'Ohana: -1 gone, items 35 → 34; Scat Cat's Club - Café: -17 gone; scat-cats-club-cafe: items HTTP 404
+- [2026-12-07 23:32Z] DLR: Plaza Inn: -1 gone, items 31 → 30
 - [2026-12-07 09:23Z] DLR: Pym Test Kitchen: +2 new, items 44 → 46; Pym Tasting Lab: +1 new, items 17 → 18
 
 ## Monitor health
-- closure-watch: last run 14.0h ago STALE (limit 8h)
-- dlr-permit-watch: last run 13.4h ago STALE (limit 8h); anaheim-accela PARTIAL
-- wdw-permit-watch: last run 13.5h ago STALE (limit 8h)
-- disney-menu-watch: last run 14.0h ago STALE (limit 8h)
-- wdw-menu-watch: last run 12.3h ago STALE (limit 8h)
-- paris-menu-watch: last run 0.8h ago OK
-- shanghai-menu-watch: last run 22.3h ago OK
+- closure-watch: last run 9.1h ago STALE (limit 8h)
+- dlr-permit-watch: last run 8.8h ago STALE (limit 8h)
+- wdw-permit-watch: last run 7.1h ago OK
+- disney-menu-watch: last run 9.1h ago STALE (limit 8h)
+- wdw-menu-watch: last run 5.3h ago OK
+- paris-menu-watch: last run 10.1h ago OK
+- shanghai-menu-watch: last run 3.7h ago OK
