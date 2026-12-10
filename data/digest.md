@@ -1,42 +1,47 @@
 # Scoop monitor digest
-Generated 2026-12-09 21:49Z. Covers 2026-12-08 21:49Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-10 10:04Z. Covers 2026-12-09 10:04Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- closure-watch is STALE: last run 9.5h ago (limit 8h)
-- dlr-permit-watch is STALE: last run 8.9h ago (limit 8h)
-- wdw-permit-watch is STALE: last run 9.0h ago (limit 8h)
-- disney-menu-watch is STALE: last run 9.5h ago (limit 8h)
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-09 18:46Z): scat-cats-club-cafe: HTTP 404
+- shanghai-menu-watch is STALE: last run 27.5h ago (limit 26h)
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-10 08:48Z): scat-cats-club-cafe: HTTP 404
 
-## Closures (1)
+## Closures (13)
 - [2026-12-09] WDW ENTERED THE WINDOW: Living with the Land – Glimmering Greenhouses (EPCOT) Closed 2027-01-07..2027-01-07
+- [2026-12-10] DLR EXTENDED: "it's a small world" (Disneyland Park) Closed 2026-12-10..2027-01-08 (was 2026-12-09..2027-01-06)
+- [2026-12-10] WDW NEW CLOSURE: Chairlift (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Cross Country Creek (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Downhill Double Dipper (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Melt-Away Bay (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Runoff Rapids (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Ski Patrol Training Camp (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Snow Stormers (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Summit Plummet (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Teamboat Springs (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Tike's Peak (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
+- [2026-12-10] WDW NEW CLOSURE: Toboggan Racers (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
 
-## Permits (12)
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-05479 [Plan Review -> Issued]: DLH - Discovery Tower/Palm Breeze Bar - Tenant Improvement: Install sliding glass wall system at (4) sides. Plumbing and electrical to reroute underground utilities.
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-04967 [Issued -> Finaled]: DLR - Main Street Station - Candlelight Procession '26 - Miscellaneous: Install outdoor steel platforms with stairs, accessible platform with ramp, wheelchair lift, audio booth and (8) light/audio towers. (30 days max)
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-04536 [Issued -> Finaled]: Electrical to support DCA - Grizzly Peak - Tenant Improvement. REF BLD2026-03182
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-04535 [Issued -> Finaled]: Electrical to support DCA - Grizzly Peak - Humphrey's Service & Supplies - Tenant Improvement. REF BLD2026-03192
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-04532 [Issued -> Finaled]: Electrical to support DCA - Avengers Campus/Guest RR - Tenant Improvement. REF BLD2026-03264
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-04530 [Issued -> Finaled]: Electrical to support DCA - Ramone's House of Body Art - Tenant Improvement. REF BLD2026-03049
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-04529 [Issued -> Finaled]: Electrical to support DCA - Grizzly Peak - Rushin' River Outfitters - Tenant Improvement. REF BLD2026-03191
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-04450 [Issued -> Finaled]: DCA - Avenger's Campus - Tenant Improvement: Install (6) electric heaters anchored at existing shade structure. Modify ceiling joists. With electrical.
-- [2026-12-09 00:06Z] DLR STATUS BLD2026-04426 [Issued -> Finaled]: Electrical to support DTD - Star Wars Trading Post/BLDG DD - Tenant Improvement. REF BLD2026-02705
-- [2026-12-09 00:06Z] DLR STATUS (revision) BLD2025-05680-REV03 [Plan Review -> Closed]: DTD - Lilo Parking Lot - Site Work: Replace light fixtures for (7) existing light poles, install (4) new light poles and new gate arm with associated electrical. Restripe and new curb ramps.
-- [2026-12-09 00:06Z] DLR STATUS (revision) BLD2025-05390-REV02 [Plan Review -> Closed]: DLR - Docking Bay #7 - Electrical: Provide power for CO2 monitoring equipment.
-- [2026-12-09 00:06Z] DLR STATUS (revision) BLD2025-01654-REV04 [Plan Review -> Approved]: DTD - Pump Room - 434E - Area Development: Install new underground vault to re-route existing underground utility lines that support existing fountain. With mechanical, electrical and plumbing.
+## Permits (8)
+- [2026-12-10 04:10Z] DLR STATUS BLD2026-04797 [Plan Review -> Ready to Issue]: DCA - Avenger's Campus - Spiderman Webslingers - Tenant Improvement: Install new anchorage and power and eye wash station for prefabricated maintenance platform. With electrical and plumbing.
+- [2026-12-10 04:10Z] DLR STATUS BLD2026-03329 [Issued -> Finaled]: DLR - Ball Cast Member Lot - Accessory Building: 44 sq ft security booth on new concrete pad. Replace curb and ramp. With electrical.
+- [2026-12-10 04:10Z] DLR STATUS (revision) BLD2026-00646-REV02 [Plan Review -> Closed]: DLR - Monorail Shop/North Service Area - Tenant Improvement: 326 sq ft platform at pier #M9 and 298 sq ft platform at pier #254. 22 ln ft x 8 ft tall enclosure under each platform stair. With electrical.
+- [2026-12-10 04:10Z] DLR STATUS (revision) BLD2025-05597-REV05 [Plan Review -> Closed]: DLR - New Orleans Square/Train Station - New Commercial Construction: 357 sq ft breakroom building with restroom. With mechanical, electrical and plumbing.
+- [2026-12-10 04:10Z] DLR STATUS (revision) BLD2025-01654-REV04 [Approved -> Closed]: DTD - Pump Room - 434E - Area Development: Install new underground vault to re-route existing underground utility lines that support existing fountain. With mechanical, electrical and plumbing.
+- [2026-12-10 04:10Z] DLR NEW BLD2026-06129 [Plan Review]: DTD - Tram Loading Area - Plumbing: Install isolation valve to existing water main.
+- [2026-12-10 04:10Z] DLR NEW (revision) BLD2025-04687-REV04 [Closed]: DCA - 760 Block - Area Development - Site Work: 180 ln. ft. x 10 ft. max height chain link fences, 2,429 ln. ft. x 8 ft. max height retaining walls, 20 ln. ft. x over 8ft. high retaining walls, 68 ln. ft. x 9 ft. 4 in. max heigh block walls, metal and glass railing and (50) light poles. With electrical and plumbing.
+- [2026-12-10 04:10Z] DLR NEW (revision) BLD2025-04584-REV33 [Closed]: DCA - 760 Block/BLDG #761 - New Commercial Construction: 110,757 sq. ft. attraction building with restrooms, offices and breakroom. Construct 3,425 sq. ft. of canopies and (9) awnings.
 
 ## Menu prices by venue (0)
 - none
 
 ## Menu daily reports (new/gone items, venue changes) (2)
+- [2026-12-10 08:48Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-09 18:46Z] WDW: Refreshment Outpost: -10 gone, items 16 → 6; Tangierine Café: Flavors of the Medina: -1 gone; Tangierine Café: items Flavors of the Medina: 10 → 9; scat-cats-club-cafe: items HTTP 404
-- [2026-12-09 02:21Z] WDW: Pinocchio Village Haus: +1 new, items 43 → 44; Rainforest Cafe® at Disney Springs Marketplace: +2 new, items 100 → 102; Holiday Kitchen - Season’s Eatings: -4 gone, items 15 → 10; scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 9.5h ago STALE (limit 8h)
-- dlr-permit-watch: last run 8.9h ago STALE (limit 8h)
-- wdw-permit-watch: last run 9.0h ago STALE (limit 8h)
-- disney-menu-watch: last run 9.5h ago STALE (limit 8h)
-- wdw-menu-watch: last run 3.0h ago OK
-- paris-menu-watch: last run 11.9h ago OK
-- shanghai-menu-watch: last run 15.2h ago OK
+- closure-watch: last run 6.2h ago OK
+- dlr-permit-watch: last run 5.8h ago OK
+- wdw-permit-watch: last run 5.9h ago OK
+- disney-menu-watch: last run 6.2h ago OK
+- wdw-menu-watch: last run 1.3h ago OK
+- paris-menu-watch: last run 7.6h ago OK
+- shanghai-menu-watch: last run 27.5h ago STALE (limit 26h)
