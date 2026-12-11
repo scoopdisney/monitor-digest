@@ -1,12 +1,16 @@
 # Scoop monitor digest
-Generated 2026-12-10 10:04Z. Covers 2026-12-09 10:04Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-11 03:56Z. Covers 2026-12-10 03:56Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- shanghai-menu-watch is STALE: last run 27.5h ago (limit 26h)
+- closure-watch is STALE: last run 8.8h ago (limit 8h)
+- dlr-permit-watch is STALE: last run 8.2h ago (limit 8h)
+- wdw-permit-watch is STALE: last run 8.2h ago (limit 8h)
+- disney-menu-watch is STALE: last run 8.7h ago (limit 8h)
+- wdw-menu-watch is STALE: last run 19.1h ago (limit 8h)
 - wdw-menu-watch: 1 failure(s) in last run (2026-12-10 08:48Z): scat-cats-club-cafe: HTTP 404
+- paris-menu-watch: 2 failure(s) in last run (2026-12-10 17:48Z): https://www.disneylandparis.com/en-gb/dining/disney-adventure-world/ice-cream-creations: HTTP Error 404: Not Found · https://www.disneylandparis.com/en-gb/dining/disney-village/billy-bobs-buffet: HTTP
 
-## Closures (13)
-- [2026-12-09] WDW ENTERED THE WINDOW: Living with the Land – Glimmering Greenhouses (EPCOT) Closed 2027-01-07..2027-01-07
+## Closures (12)
 - [2026-12-10] DLR EXTENDED: "it's a small world" (Disneyland Park) Closed 2026-12-10..2027-01-08 (was 2026-12-09..2027-01-06)
 - [2026-12-10] WDW NEW CLOSURE: Chairlift (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
 - [2026-12-10] WDW NEW CLOSURE: Cross Country Creek (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
@@ -20,7 +24,8 @@ Generated 2026-12-10 10:04Z. Covers 2026-12-09 10:04Z to now (24h). Every line s
 - [2026-12-10] WDW NEW CLOSURE: Tike's Peak (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
 - [2026-12-10] WDW NEW CLOSURE: Toboggan Racers (Disney's Blizzard Beach Water Park) Closed 2026-12-11..2026-12-11
 
-## Permits (8)
+## Permits (9)
+- [2026-12-10 19:43Z] DLR STATUS BLD2026-04797 [Ready to Issue -> Issued]: DCA - Avenger's Campus - Spiderman Webslingers - Tenant Improvement: Install new anchorage and power and eye wash station for prefabricated maintenance platform. With electrical and plumbing.
 - [2026-12-10 04:10Z] DLR STATUS BLD2026-04797 [Plan Review -> Ready to Issue]: DCA - Avenger's Campus - Spiderman Webslingers - Tenant Improvement: Install new anchorage and power and eye wash station for prefabricated maintenance platform. With electrical and plumbing.
 - [2026-12-10 04:10Z] DLR STATUS BLD2026-03329 [Issued -> Finaled]: DLR - Ball Cast Member Lot - Accessory Building: 44 sq ft security booth on new concrete pad. Replace curb and ramp. With electrical.
 - [2026-12-10 04:10Z] DLR STATUS (revision) BLD2026-00646-REV02 [Plan Review -> Closed]: DLR - Monorail Shop/North Service Area - Tenant Improvement: 326 sq ft platform at pier #M9 and 298 sq ft platform at pier #254. 22 ln ft x 8 ft tall enclosure under each platform stair. With electrical.
@@ -34,14 +39,14 @@ Generated 2026-12-10 10:04Z. Covers 2026-12-09 10:04Z to now (24h). Every line s
 - none
 
 ## Menu daily reports (new/gone items, venue changes) (2)
+- [2026-12-10 19:11Z] DLR: Pym Test Kitchen: +2 new, -2 gone; Pym Tasting Lab: +1 new, -1 gone
 - [2026-12-10 08:48Z] WDW: scat-cats-club-cafe: items HTTP 404
-- [2026-12-09 18:46Z] WDW: Refreshment Outpost: -10 gone, items 16 → 6; Tangierine Café: Flavors of the Medina: -1 gone; Tangierine Café: items Flavors of the Medina: 10 → 9; scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 6.2h ago OK
-- dlr-permit-watch: last run 5.8h ago OK
-- wdw-permit-watch: last run 5.9h ago OK
-- disney-menu-watch: last run 6.2h ago OK
-- wdw-menu-watch: last run 1.3h ago OK
-- paris-menu-watch: last run 7.6h ago OK
-- shanghai-menu-watch: last run 27.5h ago STALE (limit 26h)
+- closure-watch: last run 8.8h ago STALE (limit 8h)
+- dlr-permit-watch: last run 8.2h ago STALE (limit 8h)
+- wdw-permit-watch: last run 8.2h ago STALE (limit 8h)
+- disney-menu-watch: last run 8.7h ago STALE (limit 8h)
+- wdw-menu-watch: last run 19.1h ago STALE (limit 8h)
+- paris-menu-watch: last run 10.1h ago OK
+- shanghai-menu-watch: last run 12.7h ago OK
