@@ -1,31 +1,36 @@
 # Scoop monitor digest
-Generated 2026-12-14 08:19Z. Covers 2026-12-13 08:19Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-15 05:44Z. Covers 2026-12-14 05:44Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- wdw-menu-watch is STALE: last run 26.8h ago (limit 8h)
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-13 23:34Z): scat-cats-club-cafe: HTTP 404
-- paris-menu-watch: 1 failure(s) in last run (2026-12-14 00:37Z): H03R00_cape-cod.pdf: not a PDF
+- wdw-menu-watch is STALE: last run 12.8h ago (limit 8h)
+- shanghai-menu-watch is STALE: last run 28.0h ago (limit 26h)
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-14 16:59Z): scat-cats-club-cafe: HTTP 404
 
-## Closures (3)
-- [2026-12-13] DLR ENTERED THE WINDOW: Grizzly River Run (Disney California Adventure Park) Refurbishment 2027-01-11..2027-01-11
-- [2026-12-13] DLR ENTERED THE WINDOW: Mark Twain Riverboat (Disneyland Park) Refurbishment 2027-01-11..2027-01-11
-- [2026-12-13] WDW ENTERED THE WINDOW: Pirates of the Caribbean (Magic Kingdom Park) Refurbishment 2027-01-11..2027-01-11
+## Closures (1)
+- [2026-12-15] WDW REOPENED: Tiana's Bayou Adventure (Magic Kingdom Park) Refurbishment 2026-12-15..2026-12-17 (was 2026-12-15..2026-12-17)
 
-## Permits (0)
-- none
+## Permits (8)
+- [2026-12-15 03:40Z] DLR STATUS BLD2026-05362 [Plan Review -> Issued]: GCH - Holiday Overlay - Miscellaneous: Install (5) suspended wreaths and (1) stained glass themed monument. (11/01/26 thru 01/07/27)
+- [2026-12-15 03:40Z] DLR STATUS BLD2026-05142 [Issued -> Finaled]: Electrical to support DLR - Katella Ave Access Improvements - Site Work. REF:BLD2025-06369
+- [2026-12-15 03:40Z] DLR STATUS BLD2026-03089 [Plan Review -> Ready to Issue]: DLR - Roundhouse/North Service Area - Plumbing: Install underground drainage connections to rain diverter system.
+- [2026-12-15 03:40Z] DLR NEW BLD2026-06210 [Plan Review]: DF CONF
+- [2026-12-15 03:40Z] DLR NEW BLD2026-06196 [Plan Review]: (PLAN CHECK ONLY) DLR - Bayou Country - Tenant Improvement: Winne the Pooh - Replace roof top boilers with two new. Equipment mounted on new roof pad. Hot water pipes to connect to Hungry Bear with trenching. With mechanical, electrical and plumbing. Hungry Bear - Replace boilers with two heat exchangers in the attic. Sister ceiling joists. With mechanical, electrical and plumbing.REF BLD2026-06197/-06198
+- [2026-12-15 03:40Z] DLR NEW BLD2026-06191 [Plan Review]: (PLAN CHECK ONLY) DLR - Frontierland - Miscellaneous: Install interim water heater inside basement of River Belle. Install exterior interim water heater at Golden Horseshoe. With electrical and plumbing. REF: BLD2026-06192/-06193. (BLD2026-06188)
+- [2026-12-15 03:40Z] DLR NEW BLD2026-06188 [Plan Review]: (PLAN CHECK ONLY) DLR - FRONTIERLAND - Tenant Improvement: Replace boilers and hot water heaters in basement for River Belle. Replace boilers and remove storage tanks for Golden Horseshoe in attic with new equipment pad. With electrical mechanical and plumbing. REF: BLD2026-06189/-06190 (BLD2026-06191)
+- [2026-12-15 03:40Z] DLR NEW (revision) BLD2025-06431-REV05 [Plan Review]: DLR - East Parking Structure - New Commercial Construction: 3,115,680 sq ft 7-level open parking structure core and shell. 13,945 sq ft for (18) canopies. (129) light poles at roof level. Install 316 EV chargers. With limited mechanical, electrical and plumbing.
 
-## Menu prices by venue (0)
-- none
+## Menu prices by venue (1)
+- [2026-12-14 16:55Z] WDW Vivoli il Gelato (Disney Springs): 5 changes (5 up, 0 down), 4.2% to 6.3%
 
 ## Menu daily reports (new/gone items, venue changes) (2)
+- [2026-12-14 16:59Z] WDW: Vivoli il Gelato: +9 new, -12 gone, items 44 → 41 LIKELY NEW MENU; scat-cats-club-cafe: items HTTP 404
 - [2026-12-14 06:02Z] DLR: Cafe Orleans: -1 gone, items 32 → 31
-- [2026-12-13 23:34Z] WDW: scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 2.3h ago OK
-- dlr-permit-watch: last run 1.8h ago OK
-- wdw-permit-watch: last run 1.9h ago OK
-- disney-menu-watch: last run 2.3h ago OK
-- wdw-menu-watch: last run 26.8h ago STALE (limit 8h)
-- paris-menu-watch: last run 7.7h ago OK
-- shanghai-menu-watch: last run 6.6h ago OK
+- closure-watch: last run 2.6h ago OK
+- dlr-permit-watch: last run 2.0h ago OK
+- wdw-permit-watch: last run 2.0h ago OK
+- disney-menu-watch: last run 2.6h ago OK
+- wdw-menu-watch: last run 12.8h ago STALE (limit 8h)
+- paris-menu-watch: last run 11.1h ago OK
+- shanghai-menu-watch: last run 28.0h ago STALE (limit 26h)
