@@ -1,11 +1,8 @@
 # Scoop monitor digest
-Generated 2026-12-18 23:10Z. Covers 2026-12-17 23:10Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-19 02:44Z. Covers 2026-12-18 02:44Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- wdw-permit-watch / sfwmd-erp is FAILING: fetch failed
-- disney-menu-watch is STALE: last run 17.0h ago (limit 8h)
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-18 21:00Z): scat-cats-club-cafe: HTTP 404
-- paris-menu-watch: 1 failure(s) in last run (2026-12-18 19:32Z): https://www.disneylandparis.com/en-gb/dining/disneys-sequoia-lodge/redwood-bar-and-lounge: HTTP Error 404: Not Found
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-19 02:01Z): scat-cats-club-cafe: HTTP 404
 
 ## Closures (22)
 - [2026-12-18] WDW NEW CLOSURE: Chairlift (Disney's Blizzard Beach Water Park) Closed 2026-12-18..2026-12-19
@@ -31,7 +28,8 @@ Generated 2026-12-18 23:10Z. Covers 2026-12-17 23:10Z to now (24h). Every line s
 - [2026-12-18] WDW EXTENDED: Tike's Peak (Disney's Blizzard Beach Water Park) Closed 2026-12-18..2026-12-20 (was 2026-12-18..2026-12-19)
 - [2026-12-18] WDW EXTENDED: Toboggan Racers (Disney's Blizzard Beach Water Park) Closed 2026-12-18..2026-12-20 (was 2026-12-18..2026-12-19)
 
-## Permits (12)
+## Permits (13)
+- [2026-12-19 01:19Z] DLR NEW SWI2026-00110 [Plan Review]: PPH - Pool and Spa - Alteration: Remove and replace pumps for water slide/spa/pool with new power. Install UV filter to spa.
 - [2026-12-18 20:32Z] DLR STATUS BLD2026-06245 [Ready to Issue -> Issued]: DLR - North Service Area - Electrical: Install receptacles at existing workstations #221i-j.
 - [2026-12-18 13:54Z] DLR STATUS (revision) BLD2025-06582-REV02 [Plan Review -> Closed]: DCA - Gate 10/BOH - Area Development: Modify drive aisles, pedestrian pathway and install (12) new light poles at new rideshare location.
 - [2026-12-18 13:54Z] DLR NEW BLD2026-06259 [Ready to Issue]: Electrical to support DCA - Avenger's Campus - Spiderman Webslingers - Tenant Improvement. REF BLD2026-04797
@@ -49,16 +47,16 @@ Generated 2026-12-18 23:10Z. Covers 2026-12-17 23:10Z to now (24h). Every line s
 - none
 
 ## Menu daily reports (new/gone items, venue changes) (4)
+- [2026-12-19 02:01Z] WDW: Main Street Bakery: -13 gone, items 58 → 45; Connections Café: -12 gone, items 57 → 45; The Trolley Car Café: -13 gone, items 57 → 44; Creature Comforts: -2 gone, items 55 → 42; STARBUCKS® at Disney Springs Marketplace: items 225 → 219; STARBUCKS® at Disney Springs West Side: items 225 → 219; scat-cats-club-cafe: items HTTP 404; unlisted: 23 more gone
 - [2026-12-18 21:00Z] WDW: Satu'li Canteen: -3 gone, items 51 → 48; scat-cats-club-cafe: items HTTP 404
 - [2026-12-18 14:47Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-18 07:52Z] WDW: scat-cats-club-cafe: items HTTP 404
-- [2026-12-17 23:26Z] WDW: scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 2.9h ago OK
-- dlr-permit-watch: last run 2.6h ago OK
-- wdw-permit-watch: last run 2.6h ago RAN; sfwmd-erp FAILING: fetch failed
-- disney-menu-watch: last run 17.0h ago STALE (limit 8h)
-- wdw-menu-watch: last run 2.2h ago OK
-- paris-menu-watch: last run 3.6h ago OK
-- shanghai-menu-watch: last run 16.7h ago OK
+- closure-watch: last run 1.7h ago OK
+- dlr-permit-watch: last run 1.4h ago OK
+- wdw-permit-watch: last run 1.4h ago OK
+- disney-menu-watch: last run 1.7h ago OK
+- wdw-menu-watch: last run 0.7h ago OK
+- paris-menu-watch: last run 2.5h ago OK
+- shanghai-menu-watch: last run 1.6h ago OK
