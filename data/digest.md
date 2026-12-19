@@ -1,10 +1,10 @@
 # Scoop monitor digest
-Generated 2026-12-19 14:44Z. Covers 2026-12-18 14:44Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-19 18:55Z. Covers 2026-12-18 18:55Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- wdw-permit-watch / sfwmd-erp is FAILING: fetch failed
-- disney-menu-watch is STALE: last run 13.7h ago (limit 8h)
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-19 13:56Z): scat-cats-club-cafe: HTTP 404
+- disney-menu-watch is STALE: last run 17.9h ago (limit 8h)
+- wdw-menu-watch is STALE: last run 11.4h ago (limit 8h)
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-19 18:11Z): scat-cats-club-cafe: HTTP 404
 
 ## Closures (23)
 - [2026-12-18] WDW NEW CLOSURE: Chairlift (Disney's Blizzard Beach Water Park) Closed 2026-12-18..2026-12-19
@@ -39,17 +39,17 @@ Generated 2026-12-19 14:44Z. Covers 2026-12-18 14:44Z to now (24h). Every line s
 - none
 
 ## Menu daily reports (new/gone items, venue changes) (5)
+- [2026-12-19 18:11Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-19 13:56Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-19 07:34Z] WDW: Auntie Gravity's Galactic Goodies: items 16 → 17; scat-cats-club-cafe: items HTTP 404
 - [2026-12-19 02:01Z] WDW: Main Street Bakery: -13 gone, items 58 → 45; Connections Café: -12 gone, items 57 → 45; The Trolley Car Café: -13 gone, items 57 → 44; Creature Comforts: -2 gone, items 55 → 42; STARBUCKS® at Disney Springs Marketplace: items 225 → 219; STARBUCKS® at Disney Springs West Side: items 225 → 219; scat-cats-club-cafe: items HTTP 404; unlisted: 23 more gone
 - [2026-12-18 21:00Z] WDW: Satu'li Canteen: -3 gone, items 51 → 48; scat-cats-club-cafe: items HTTP 404
-- [2026-12-18 14:47Z] WDW: scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 1.8h ago OK
-- dlr-permit-watch: last run 4.6h ago OK
-- wdw-permit-watch: last run 4.6h ago RAN; sfwmd-erp FAILING: fetch failed
-- disney-menu-watch: last run 13.7h ago STALE (limit 8h)
-- wdw-menu-watch: last run 7.2h ago OK
-- paris-menu-watch: last run 5.8h ago OK
-- shanghai-menu-watch: last run 13.6h ago OK
+- closure-watch: last run 1.5h ago OK
+- dlr-permit-watch: last run 3.4h ago OK
+- wdw-permit-watch: last run 2.2h ago OK
+- disney-menu-watch: last run 17.9h ago STALE (limit 8h)
+- wdw-menu-watch: last run 11.4h ago STALE (limit 8h)
+- paris-menu-watch: last run 4.0h ago OK
+- shanghai-menu-watch: last run 17.8h ago OK
