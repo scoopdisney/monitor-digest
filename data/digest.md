@@ -1,9 +1,10 @@
 # Scoop monitor digest
-Generated 2026-12-20 18:55Z. Covers 2026-12-19 18:55Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-20 22:54Z. Covers 2026-12-19 22:54Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- disney-menu-watch is STALE: last run 18.5h ago (limit 8h)
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-20 14:10Z): scat-cats-club-cafe: HTTP 404
+- wdw-permit-watch / sfwmd-erp is FAILING: fetch failed
+- disney-menu-watch is STALE: last run 22.5h ago (limit 8h)
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-20 20:32Z): scat-cats-club-cafe: HTTP 404
 
 ## Closures (4)
 - [2026-12-19] DLR NEW CLOSURE: A Toontown Christmas with Santa (Disneyland Park) Closed 2026-12-25..2027-01-06
@@ -18,16 +19,16 @@ Generated 2026-12-20 18:55Z. Covers 2026-12-19 18:55Z to now (24h). Every line s
 - none
 
 ## Menu daily reports (new/gone items, venue changes) (4)
+- [2026-12-20 20:32Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-20 14:10Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-20 07:43Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-20 01:46Z] WDW: scat-cats-club-cafe: items HTTP 404
-- [2026-12-19 22:51Z] WDW: scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 1.2h ago OK
-- dlr-permit-watch: last run 5.5h ago OK
-- wdw-permit-watch: last run 1.9h ago OK
-- disney-menu-watch: last run 18.5h ago STALE (limit 8h)
-- wdw-menu-watch: last run 4.8h ago OK
-- paris-menu-watch: last run 2.0h ago OK
-- shanghai-menu-watch: last run 18.3h ago OK
+- closure-watch: last run 0.8h ago OK
+- dlr-permit-watch: last run 2.7h ago OK
+- wdw-permit-watch: last run 2.8h ago RAN; sfwmd-erp FAILING: fetch failed
+- disney-menu-watch: last run 22.5h ago STALE (limit 8h)
+- wdw-menu-watch: last run 2.4h ago OK
+- paris-menu-watch: last run 1.7h ago OK
+- shanghai-menu-watch: last run 22.2h ago OK
