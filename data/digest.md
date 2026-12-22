@@ -1,11 +1,10 @@
 # Scoop monitor digest
-Generated 2026-12-22 09:37Z. Covers 2026-12-21 09:37Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-22 17:16Z. Covers 2026-12-21 17:16Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- closure-watch is STALE: last run 8.4h ago (limit 8h)
 - wdw-permit-watch / sfwmd-erp is FAILING: fetch failed
-- disney-menu-watch is STALE: last run 8.4h ago (limit 8h)
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-22 03:45Z): scat-cats-club-cafe: HTTP 404
+- disney-menu-watch is STALE: last run 16.1h ago (limit 8h)
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-22 12:30Z): scat-cats-club-cafe: HTTP 404
 - shanghai-menu-watch: 1 failure(s) in last run (2026-12-22 03:13Z): chipmunk-snacks chipmunk_snacks.pdf: IncompleteRead(1040384 bytes read, 219282970 more expected)
 
 ## Closures (0)
@@ -26,16 +25,17 @@ Generated 2026-12-22 09:37Z. Covers 2026-12-21 09:37Z to now (24h). Every line s
 - [2026-12-21 20:04Z] WDW The Edison (Disney Springs): 4 changes (4 up, 0 down), 1.9% to 6.1%
 - [2026-12-21 20:04Z] WDW End Zone Food Court (All-Star Sports Resort): 1 changes (1 up, 0 down), 7.7% to 7.7%
 
-## Menu daily reports (new/gone items, venue changes) (3)
+## Menu daily reports (new/gone items, venue changes) (4)
+- [2026-12-22 12:30Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-22 03:45Z] WDW: Paradiso 37, Taste of the Americas: +3 new, -6 gone, items 106 → 103; Beaches & Cream Soda Shop: -1 gone, items 82 → 81; scat-cats-club-cafe: items HTTP 404
 - [2026-12-22 01:11Z] DLR: Palm Breeze Bar: -1 gone, items 83 → 82
 - [2026-12-21 20:08Z] WDW: The Edison: +14 new, -6 gone, items 101 → 110 LIKELY NEW MENU; Sassagoula Floatworks and Food Factory: +3 new, -3 gone; scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 8.4h ago STALE (limit 8h)
-- dlr-permit-watch: last run 6.2h ago OK
-- wdw-permit-watch: last run 3.6h ago RAN; sfwmd-erp FAILING: fetch failed
-- disney-menu-watch: last run 8.4h ago STALE (limit 8h)
-- wdw-menu-watch: last run 5.9h ago OK
-- paris-menu-watch: last run 3.9h ago OK
-- shanghai-menu-watch: last run 6.4h ago OK
+- closure-watch: last run 6.3h ago OK
+- dlr-permit-watch: last run 5.6h ago OK
+- wdw-permit-watch: last run 5.6h ago RAN; sfwmd-erp FAILING: fetch failed
+- disney-menu-watch: last run 16.1h ago STALE (limit 8h)
+- wdw-menu-watch: last run 4.8h ago OK
+- paris-menu-watch: last run 3.7h ago OK
+- shanghai-menu-watch: last run 6.0h ago OK
