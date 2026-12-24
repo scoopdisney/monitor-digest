@@ -1,10 +1,12 @@
 # Scoop monitor digest
-Generated 2026-12-24 03:44Z. Covers 2026-12-23 03:44Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-24 10:58Z. Covers 2026-12-23 10:58Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- wdw-menu-watch is STALE: last run 15.7h ago (limit 8h)
+- closure-watch is STALE: last run 8.8h ago (limit 8h)
+- dlr-permit-watch is STALE: last run 8.2h ago (limit 8h)
+- disney-menu-watch is STALE: last run 8.8h ago (limit 8h)
 - disney-menu-watch: 1 failure(s) in last run (2026-12-24 02:12Z): little-red-wagon: HTTP 404
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-24 00:01Z): scat-cats-club-cafe: HTTP 404
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-24 08:25Z): scat-cats-club-cafe: HTTP 404
 
 ## Closures (0)
 - none
@@ -21,7 +23,8 @@ Generated 2026-12-24 03:44Z. Covers 2026-12-23 03:44Z to now (24h). Every line s
 ## Menu prices by venue (0)
 - none
 
-## Menu daily reports (new/gone items, venue changes) (6)
+## Menu daily reports (new/gone items, venue changes) (7)
+- [2026-12-24 08:25Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-24 02:12Z] DLR: little-red-wagon: items HTTP 404
 - [2026-12-24 00:01Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-23 19:50Z] WDW: scat-cats-club-cafe: items HTTP 404
@@ -30,10 +33,10 @@ Generated 2026-12-24 03:44Z. Covers 2026-12-23 03:44Z to now (24h). Every line s
 - [2026-12-23 11:08Z] DLR: little-red-wagon: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 1.5h ago OK
-- dlr-permit-watch: last run 1.0h ago OK
-- wdw-permit-watch: last run 1.1h ago OK
-- disney-menu-watch: last run 1.5h ago OK
-- wdw-menu-watch: last run 15.7h ago STALE (limit 8h)
-- paris-menu-watch: last run 2.5h ago OK
-- shanghai-menu-watch: last run 1.4h ago OK
+- closure-watch: last run 8.8h ago STALE (limit 8h)
+- dlr-permit-watch: last run 8.2h ago STALE (limit 8h)
+- wdw-permit-watch: last run 5.5h ago OK
+- disney-menu-watch: last run 8.8h ago STALE (limit 8h)
+- wdw-menu-watch: last run 2.6h ago OK
+- paris-menu-watch: last run 1.0h ago OK
+- shanghai-menu-watch: last run 8.6h ago OK
