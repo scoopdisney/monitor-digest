@@ -1,15 +1,12 @@
 # Scoop monitor digest
-Generated 2026-12-27 23:19Z. Covers 2026-12-26 23:19Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-28 03:27Z. Covers 2026-12-27 03:27Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- disney-menu-watch is STALE: last run 16.5h ago (limit 8h)
-- wdw-menu-watch is STALE: last run 21.0h ago (limit 8h)
-- disney-menu-watch: 1 failure(s) in last run (2026-12-27 20:19Z): little-red-wagon: HTTP 404
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-27 18:46Z): scat-cats-club-cafe: HTTP 404
-- shanghai-menu-watch: last run ABORTED (2026-12-27 14:21Z): 
+- wdw-menu-watch is STALE: last run 25.1h ago (limit 8h)
+- disney-menu-watch: 1 failure(s) in last run (2026-12-28 01:56Z): little-red-wagon: HTTP 404
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-27 23:34Z): scat-cats-club-cafe: HTTP 404
 
-## Closures (15)
-- [2026-12-26] WDW ENTERED THE WINDOW: Kilimanjaro Safaris: Twilight Tales — Limited Time Offering (Disney's Animal Kingdom Theme Park) Closed 2027-01-24..2027-01-24
+## Closures (14)
 - [2026-12-27] DLR NEW CLOSURE: Davy Crockett's Explorer Canoes (Disneyland Park) Closed 2027-01-11..2027-01-14
 - [2026-12-27] DLR NEW CLOSURE: Sailing Ship Columbia (Disneyland Park) Closed 2027-01-11..2027-01-15
 - [2026-12-27] DLR EXTENDED: Mark Twain Riverboat (Disneyland Park) Refurbishment 2027-01-12..2027-01-15 (was 2027-01-11..2027-01-14)
@@ -31,19 +28,20 @@ Generated 2026-12-27 23:19Z. Covers 2026-12-26 23:19Z to now (24h). Every line s
 ## Menu prices by venue (0)
 - none
 
-## Menu daily reports (new/gone items, venue changes) (6)
+## Menu daily reports (new/gone items, venue changes) (7)
+- [2026-12-28 01:56Z] DLR: Alien Pizza Planet: +1 new, -1 gone; little-red-wagon: items HTTP 404
+- [2026-12-27 23:34Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-27 20:19Z] DLR: little-red-wagon: items HTTP 404
 - [2026-12-27 18:46Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-27 14:11Z] DLR: little-red-wagon: items HTTP 404
 - [2026-12-27 11:41Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-27 06:49Z] DLR: little-red-wagon: items HTTP 404
-- [2026-12-27 02:20Z] WDW: scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 3.0h ago OK
-- dlr-permit-watch: last run 0.4h ago OK
-- wdw-permit-watch: last run 0.4h ago OK
-- disney-menu-watch: last run 16.5h ago STALE (limit 8h)
-- wdw-menu-watch: last run 21.0h ago STALE (limit 8h)
-- paris-menu-watch: last run 3.9h ago OK
-- shanghai-menu-watch: last run 16.3h ago OK
+- closure-watch: last run 1.5h ago OK
+- dlr-permit-watch: last run 4.5h ago OK
+- wdw-permit-watch: last run 4.6h ago OK
+- disney-menu-watch: last run 1.5h ago OK
+- wdw-menu-watch: last run 25.1h ago STALE (limit 8h)
+- paris-menu-watch: last run 2.8h ago OK
+- shanghai-menu-watch: last run 1.4h ago OK
