@@ -1,13 +1,12 @@
 # Scoop monitor digest
-Generated 2026-12-29 04:59Z. Covers 2026-12-28 04:59Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2026-12-29 14:01Z. Covers 2026-12-28 14:01Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- disney-menu-watch is STALE: last run 16.2h ago (limit 8h)
-- shanghai-menu-watch is STALE: last run 26.9h ago (limit 26h)
-- disney-menu-watch: 1 failure(s) in last run (2026-12-28 23:10Z): little-red-wagon: HTTP 404
-- wdw-menu-watch: 1 failure(s) in last run (2026-12-29 04:38Z): scat-cats-club-cafe: HTTP 404
+- disney-menu-watch: 1 failure(s) in last run (2026-12-29 07:53Z): little-red-wagon: HTTP 404
+- wdw-menu-watch: 1 failure(s) in last run (2026-12-29 13:23Z): scat-cats-club-cafe: HTTP 404
+- paris-menu-watch: 2 failure(s) in last run (2026-12-29 06:02Z): https://www.disneylandparis.com/en-gb/dining/disney-adventure-world/bistrot-chez-remy: HTTP Error 404: Not Found · https://www.disneylandparis.com/en-gb/dining/disney-adventure-world/chez-marie: HTTP 
 
-## Closures (11)
+## Closures (23)
 - [2026-12-28] WDW EXTENDED: Chairlift (Disney's Blizzard Beach Water Park) Closed 2026-12-28..2026-12-30 (was 2026-12-28..2026-12-29)
 - [2026-12-28] WDW EXTENDED: Cross Country Creek (Disney's Blizzard Beach Water Park) Closed 2026-12-28..2026-12-30 (was 2026-12-28..2026-12-29)
 - [2026-12-28] WDW EXTENDED: Downhill Double Dipper (Disney's Blizzard Beach Water Park) Closed 2026-12-28..2026-12-30 (was 2026-12-28..2026-12-29)
@@ -19,6 +18,18 @@ Generated 2026-12-29 04:59Z. Covers 2026-12-28 04:59Z to now (24h). Every line s
 - [2026-12-28] WDW EXTENDED: Teamboat Springs (Disney's Blizzard Beach Water Park) Closed 2026-12-28..2026-12-30 (was 2026-12-28..2026-12-29)
 - [2026-12-28] WDW EXTENDED: Tike's Peak (Disney's Blizzard Beach Water Park) Closed 2026-12-28..2026-12-30 (was 2026-12-28..2026-12-29)
 - [2026-12-28] WDW EXTENDED: Toboggan Racers (Disney's Blizzard Beach Water Park) Closed 2026-12-28..2026-12-30 (was 2026-12-28..2026-12-29)
+- [2026-12-29] WDW ENTERED THE WINDOW: Chairlift (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Cross Country Creek (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Downhill Double Dipper (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Melt-Away Bay (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Runoff Rapids (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Ski Patrol Training Camp (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Slush Gusher (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Snow Stormers (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Summit Plummet (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Teamboat Springs (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Tike's Peak (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
+- [2026-12-29] WDW ENTERED THE WINDOW: Toboggan Racers (Disney's Blizzard Beach Water Park) Closed 2027-01-27..2027-01-27
 
 ## Permits (7)
 - [2026-12-29 04:13Z] DLR STATUS BLD2026-06339 [Plan Review -> Ready to Issue]: DCA - Block 500 - Electrical: Install power to temporary restroom trailer during construction.
@@ -33,17 +44,17 @@ Generated 2026-12-29 04:59Z. Covers 2026-12-28 04:59Z to now (24h). Every line s
 - none
 
 ## Menu daily reports (new/gone items, venue changes) (5)
+- [2026-12-29 13:23Z] WDW: Connections Eatery: +3 new, items 41 → 44; Refreshment Outpost: +15 new, items 6 → 21; Block & Hans: +1 new, -2 gone, items 10 → 9; Funnel Cake: +1 new, items 8 → 9; Canada Popcorn Cart: +2 new, items 9 → 11; Sommerfest: +2 new, items 15 → 17; Sunshine Seasons: +2 new, items 81 → 83; Tangierine Café: Flavors of the Medina: +4 new; UK Beer Cart: +1 new, items 5 → 6; La Poutinerie—New!: +3 new, items 12 → 15; Regal Eagle Smokehouse: Craft Drafts & Barbecue: +1 new, -1 gone; Tangierine Café: items Flavors of the Medina: 9 → 17; scat-cats-club-cafe: items HTTP 404
+- [2026-12-29 07:53Z] DLR: little-red-wagon: items HTTP 404
 - [2026-12-29 04:38Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-28 23:10Z] DLR: little-red-wagon: items HTTP 404
 - [2026-12-28 21:25Z] WDW: The Diamond Horseshoe: +1 new, items 29 → 30; scat-cats-club-cafe: items HTTP 404
-- [2026-12-28 12:46Z] DLR: Alien Pizza Planet: +1 new, -1 gone; little-red-wagon: items HTTP 404
-- [2026-12-28 09:28Z] WDW: scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 5.8h ago OK
-- dlr-permit-watch: last run 0.7h ago OK
-- wdw-permit-watch: last run 0.8h ago OK
-- disney-menu-watch: last run 16.2h ago STALE (limit 8h)
-- wdw-menu-watch: last run 0.4h ago OK
-- paris-menu-watch: last run 6.9h ago OK
-- shanghai-menu-watch: last run 26.9h ago STALE (limit 26h)
+- closure-watch: last run 6.1h ago OK
+- dlr-permit-watch: last run 1.3h ago OK
+- wdw-permit-watch: last run 1.3h ago OK
+- disney-menu-watch: last run 6.1h ago OK
+- wdw-menu-watch: last run 0.6h ago OK
+- paris-menu-watch: last run 8.0h ago OK
+- shanghai-menu-watch: last run 6.0h ago OK
