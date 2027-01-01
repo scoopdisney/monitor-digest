@@ -1,12 +1,13 @@
 # Scoop monitor digest
-Generated 2027-01-01 10:19Z. Covers 2026-12-31 10:19Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
+Generated 2027-01-01 18:35Z. Covers 2026-12-31 18:35Z to now (24h). Every line starts with its UTC time; read only lines inside your window.
 
 ## SCANNER PROBLEMS (report these to Matthew at the top of the email)
-- disney-menu-watch: 1 failure(s) in last run (2027-01-01 07:51Z): little-red-wagon: HTTP 404
-- wdw-menu-watch: 1 failure(s) in last run (2027-01-01 03:35Z): scat-cats-club-cafe: HTTP 404
+- disney-menu-watch is STALE: last run 10.7h ago (limit 8h)
+- disney-menu-watch: 1 failure(s) in last run (2027-01-01 17:55Z): little-red-wagon: HTTP 404
+- wdw-menu-watch: 1 failure(s) in last run (2027-01-01 13:29Z): scat-cats-club-cafe: HTTP 404
 - paris-menu-watch: 1 failure(s) in last run (2027-01-01 05:34Z): P2AR02_pym.pdf: not a PDF
 
-## Closures (12)
+## Closures (18)
 - [2026-12-31] DLR NEW CLOSURE: Davy Crockett's Explorer Canoes (Disneyland Park) Closed 2026-12-31..2026-12-31
 - [2026-12-31] DLR NEW CLOSURE: Pirate's Lair on Tom Sawyer Island (Disneyland Park) Closed 2026-12-31..2026-12-31
 - [2026-12-31] DLR NEW CLOSURE: Sailing Ship Columbia (Disneyland Park) Closed 2026-12-31..2026-12-31
@@ -19,6 +20,12 @@ Generated 2027-01-01 10:19Z. Covers 2026-12-31 10:19Z to now (24h). Every line s
 - [2026-12-31] DLR NEW CLOSURE: Alice in Wonderland (Disneyland Park) Closed 2026-12-31..2026-12-31
 - [2026-12-31] DLR NEW CLOSURE: Mad Tea Party (Disneyland Park) Closed 2026-12-31..2026-12-31
 - [2026-12-31] DLR REOPENED: Mater's Jingle Jamboree (Disney California Adventure Park) Closed 2026-12-31..2027-01-01 (was 2026-12-31..2027-01-01)
+- [2027-01-01] DLR NEW CLOSURE: Davy Crockett's Explorer Canoes (Disneyland Park) Closed 2027-01-01..2027-01-01
+- [2027-01-01] DLR NEW CLOSURE: Golden Zephyr (Disney California Adventure Park) Closed 2027-01-01..2027-01-01
+- [2027-01-01] DLR NEW CLOSURE: Pirate's Lair on Tom Sawyer Island (Disneyland Park) Closed 2027-01-01..2027-01-01
+- [2027-01-01] DLR NEW CLOSURE: Sailing Ship Columbia (Disneyland Park) Closed 2027-01-01..2027-01-01
+- [2027-01-01] DLR NEW CLOSURE: Silly Symphony Swings (Disney California Adventure Park) Closed 2027-01-01..2027-01-01
+- [2027-01-01] DLR NEW CLOSURE: The Bakery Tour (Disney California Adventure Park) Closed 2027-01-01..2027-01-01
 
 ## Permits (5)
 - [2026-12-31 20:32Z] DLR STATUS PAZ2026-00741 [Received -> In Review]: Disneyland Resort
@@ -31,18 +38,18 @@ Generated 2027-01-01 10:19Z. Covers 2026-12-31 10:19Z to now (24h). Every line s
 - none
 
 ## Menu daily reports (new/gone items, venue changes) (6)
+- [2027-01-01 17:55Z] DLR: little-red-wagon: items HTTP 404
+- [2027-01-01 13:29Z] WDW: Primo Piatto: +2 new, items 169 → 171; scat-cats-club-cafe: items HTTP 404
 - [2027-01-01 07:51Z] DLR: little-red-wagon: items HTTP 404
 - [2027-01-01 03:35Z] WDW: scat-cats-club-cafe: items HTTP 404
 - [2026-12-31 23:59Z] DLR: little-red-wagon: items HTTP 404
 - [2026-12-31 20:51Z] WDW: scat-cats-club-cafe: items HTTP 404
-- [2026-12-31 17:41Z] DLR: little-red-wagon: items HTTP 404
-- [2026-12-31 12:57Z] WDW: Tangierine Café: Flavors of the Medina: +1 new, -5 gone; Connections Café: -2 gone, items 47 → 45; Connections Eatery: -2 gone, items 45 → 43; Refreshment Outpost: -6 gone, items 21 → 15; Funnel Cake: -1 gone, items 9 → 8; Sommerfest: -1 gone, items 17 → 16; Sunshine Seasons: -2 gone, items 83 → 81; Refreshment Station: -1 gone, items 5 → 4; UK Beer Cart: -1 gone, items 6 → 5; La Poutinerie—New!: -3 gone, items 15 → 12; Regal Eagle Smokehouse: Craft Drafts & Barbecue: -1 gone; Tangierine Café: items Flavors of the Medina: 17 → 12; Regal Eagle Smokehouse: items Craft Drafts & Barbecue: 45 → 44; scat-cats-club-cafe: items HTTP 404
 
 ## Monitor health
-- closure-watch: last run 2.5h ago OK
-- dlr-permit-watch: last run 7.5h ago OK
-- wdw-permit-watch: last run 4.3h ago OK
-- disney-menu-watch: last run 2.5h ago OK
-- wdw-menu-watch: last run 6.7h ago OK
-- paris-menu-watch: last run 4.8h ago OK
-- shanghai-menu-watch: last run 2.3h ago OK
+- closure-watch: last run 0.7h ago OK
+- dlr-permit-watch: last run 5.6h ago OK
+- wdw-permit-watch: last run 5.7h ago OK
+- disney-menu-watch: last run 10.7h ago STALE (limit 8h)
+- wdw-menu-watch: last run 5.1h ago OK
+- paris-menu-watch: last run 4.0h ago OK
+- shanghai-menu-watch: last run 10.5h ago OK
